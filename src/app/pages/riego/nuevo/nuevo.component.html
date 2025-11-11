@@ -1,0 +1,28 @@
+<div class="riego-nuevo-container">
+  <h3>Programar Riego</h3>
+  <form [formGroup]="form" (ngSubmit)="submit()">
+    <label>
+      Cultivo
+      <select formControlName="cultivoId">
+        <option *ngFor="let c of cultivos" [value]="c.id">{{ c.nombre }}</option>
+      </select>
+    </label>
+
+    <label>
+      Fecha programada
+      <input type="datetime-local" formControlName="fechaProgramada" />
+    </label>
+
+    <label>
+      Duración (min)
+      <input type="number" formControlName="duracionMinutos" />
+    </label>
+
+    <label>
+      Notas
+      <textarea formControlName="notas"></textarea>
+    </label>
+
+    <button type="submit">Guardar riego</button>
+  </form>
+</div>

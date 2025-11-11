@@ -1,0 +1,14 @@
+<div class="dashboard-container">
+  <h2>Dashboard</h2>
+  <p class="welcome">Bienvenido, {{ usuarioName }}</p>
+
+  <ul class="stats">
+    <li>Cultivos registrados: {{ cultivosCount }}</li>
+    <li>Planes de riego: {{ riegosCount }}</li>
+  </ul>
+
+  <nav class="dashboard-nav">
+    <a routerLink="/cultivos" routerLinkActive="active">Ir a Cultivos</a>
+    <a routerLink="/riego" routerLinkActive="active">Ir a Riego</a>
+  </nav>
+</div>

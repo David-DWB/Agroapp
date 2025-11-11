@@ -1,0 +1,72 @@
+/* app.component.css */
+
+/* Header */
+.app-header {
+  background-color: #2a5d34; /* verde profundo */
+  padding: 15px 30px;
+  color: #f5f5dc; /* beige suave */
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+}
+
+/* Nav flex */
+.app-header nav {
+  display: flex;
+  gap: 20px;
+  justify-content: center;
+  align-items: center;
+  flex-wrap: wrap;
+}
+
+/* Links */
+.app-header a {
+  color: #f5f5dc; /* beige */
+  text-decoration: none;
+  font-weight: 600;
+  font-size: 16px;
+  padding: 6px 12px;
+  border-radius: 6px;
+  transition: all 0.3s ease;
+  position: relative;
+}
+
+/* Hover y activo */
+.app-header a:hover,
+.app-header a.active {
+  color: #2a5d34; /* verde profundo */
+  background-color: #f5f5dc; /* beige */
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.15);
+}
+
+/* Main */
+.app-main {
+  padding: 30px;
+  background-color: #f9f6f1; /* beige muy suave */
+  min-height: calc(100vh - 70px); /* ajusta al header */
+}
+
+/* Opcional: animación suave al cambiar rutas */
+.router-outlet ~ * {
+  animation: fadeIn 0.3s ease-in;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(10px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+.app-header button {
+  background: transparent;
+  border: none;
+  color: white;
+  font-weight: bold;
+  cursor: pointer;
+  margin-left: 10px;
+  transition: color 0.2s;
+}
+
+.app-header button:hover {
+  color: #ffdd57;
+}

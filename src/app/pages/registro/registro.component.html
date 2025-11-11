@@ -1,0 +1,17 @@
+<div class="registro-container">
+  <h2>Registro de agricultor</h2>
+  <form [formGroup]="form" (ngSubmit)="submit()">
+    <label>Nombre
+      <input formControlName="nombre" required />
+    </label>
+    <label>Email
+      <input formControlName="email" required />
+    </label>
+    <label>Password
+      <input type="password" formControlName="password" required />
+    </label>
+    <div *ngIf="error" class="error">{{ error }}</div>
+    <button type="submit">Registrar</button>
+  </form>
+  <p class="login-text">¿Ya tienes cuenta? <a routerLink="/login">Ingresa</a></p>
+</div>

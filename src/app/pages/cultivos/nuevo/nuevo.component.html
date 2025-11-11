@@ -1,0 +1,27 @@
+<div class="nuevo-cultivo-container">
+  <h3>Agregar Cultivo</h3>
+
+  <form [formGroup]="form" (ngSubmit)="submit()">
+    <label>
+      Nombre
+      <input formControlName="nombre" required />
+    </label>
+    <label>
+      Tipo
+      <input formControlName="tipo" />
+    </label>
+    <label>
+      Ubicación
+      <input formControlName="ubicacion" />
+    </label>
+    <label>
+      Área (m²)
+      <input type="number" formControlName="area" />
+    </label>
+    <label>
+      Observaciones
+      <textarea formControlName="observaciones"></textarea>
+    </label>
+    <button type="submit">Guardar</button>
+  </form>
+</div>

@@ -1,0 +1,17 @@
+<header class="app-header">
+  <nav>
+    <a routerLink="/inicio" routerLinkActive="active">Inicio</a>
+    <a routerLink="/dashboard" routerLinkActive="active" *ngIf="auth.isAuthenticated()">Dashboard</a>
+    <a routerLink="/cultivos" routerLinkActive="active" *ngIf="auth.isAuthenticated()">Cultivos</a>
+    <a routerLink="/riego" routerLinkActive="active" *ngIf="auth.isAuthenticated()">Riego</a>
+    <a routerLink="/contacto" routerLinkActive="active">Contacto</a>
+
+    <!-- Login o Logout según estado -->
+    <a routerLink="/login" routerLinkActive="active" *ngIf="!auth.isAuthenticated()">Login</a>
+    <button (click)="logout()" *ngIf="auth.isAuthenticated()">Cerrar sesión</button>
+  </nav>
+</header>
+
+<main class="app-main">
+  <router-outlet></router-outlet>
+</main>

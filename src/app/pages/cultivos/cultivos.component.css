@@ -1,0 +1,87 @@
+.cultivos-container {
+  width: 95%;
+  max-width: 900px;
+  margin: 40px auto;
+  padding: 25px;
+  background-color: #f5f1e7; /* beige suave */
+  border-radius: 12px;
+  box-shadow: 0 6px 18px rgba(0,0,0,0.2);
+  font-family: Arial, sans-serif;
+  color: #2c3e50; /* verde oscuro suave */
+}
+
+.cultivos-container h2 {
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+.btn-agregar {
+  padding: 10px 20px;
+  background-color: #27ae60; /* verde */
+  color: white;
+  border: none;
+  border-radius: 8px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: background-color 0.3s;
+  margin-bottom: 15px;
+}
+
+.btn-agregar:hover {
+  background-color: #219150;
+}
+
+.cultivos-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-bottom: 15px;
+}
+
+.cultivos-table th, .cultivos-table td {
+  padding: 12px 15px;
+  border-bottom: 1px solid #ccc;
+  text-align: left;
+}
+
+.cultivos-table th {
+  background-color: #27ae60; /* verde encabezado */
+  color: white;
+}
+
+.cultivos-table tr:nth-child(even) {
+  background-color: #ecf0f1; /* gris muy claro */
+}
+
+.acciones button {
+  margin-right: 8px;
+  padding: 6px 12px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: bold;
+  transition: background-color 0.2s;
+}
+
+.btn-editar {
+  background-color: #f39c12; /* naranja */
+  color: white;
+}
+
+.btn-editar:hover {
+  background-color: #d68910;
+}
+
+.btn-eliminar {
+  background-color: #c0392b; /* rojo oscuro */
+  color: white;
+}
+
+.btn-eliminar:hover {
+  background-color: #a52823;
+}
+
+.sin-cultivos {
+  text-align: center;
+  color: #7f8c8d;
+  font-style: italic;
+}

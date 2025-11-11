@@ -1,0 +1,27 @@
+<div class="riego-container">
+  <h2>Planes de riego</h2>
+  <button (click)="nuevo()">Programar riego</button>
+
+  <table *ngIf="riegos.length">
+    <thead>
+      <tr>
+        <th>Cultivo</th>
+        <th>Fecha</th>
+        <th>Duración (min)</th>
+        <th>Acciones</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr *ngFor="let r of riegos">
+        <td>{{ cultivoNombre(r.cultivoId) }}</td>
+        <td>{{ r.fechaProgramada | date: 'short' }}</td>
+        <td>{{ r.duracionMinutos }}</td>
+        <td>
+          <button (click)="eliminar(r.id)">Eliminar</button>
+        </td>
+      </tr>
+    </tbody>
+  </table>
+
+  <p *ngIf="!riegos.length">No hay riegos programados.</p>
+</div>

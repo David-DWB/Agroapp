@@ -1,0 +1,15 @@
+<!-- login.component.html -->
+<div class="login-container">
+  <h2>Login</h2>
+  <form [formGroup]="form" (ngSubmit)="submit()">
+    <label>Email
+      <input formControlName="email" required />
+    </label>
+    <label>Password
+      <input type="password" formControlName="password" required />
+    </label>
+    <div *ngIf="error" class="error">{{ error }}</div>
+    <button type="submit">Ingresar</button>
+  </form>
+  <p class="register-text">¿No tienes cuenta? <a routerLink="/registro">Regístrate</a></p>
+</div>

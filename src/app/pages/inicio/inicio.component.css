@@ -1,0 +1,35 @@
+.inicio-container {
+  max-width: 700px;
+  margin: 50px auto;
+  padding: 30px;
+  background-color: #f5f1e7; /* beige suave */
+  border-radius: 12px;
+  box-shadow: 0 6px 18px rgba(0,0,0,0.2);
+  font-family: Arial, sans-serif;
+  text-align: center;
+}
+
+.inicio-container h1 {
+  color: #2c3e50; /* verde oscuro suave */
+  margin-bottom: 20px;
+}
+
+.inicio-container p {
+  color: #34495e;
+  font-size: 16px;
+  line-height: 1.5;
+  margin-bottom: 30px;
+}
+
+.inicio-container nav a {
+  color: #27ae60; /* verde */
+  font-weight: bold;
+  text-decoration: none;
+  margin: 0 10px;
+  transition: color 0.3s;
+}
+
+.inicio-container nav a:hover {
+  color: #219150; /* verde más oscuro al pasar */
+  text-decoration: underline;
+}

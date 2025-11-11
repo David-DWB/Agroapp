@@ -1,0 +1,74 @@
+.riego-container {
+  width: 95%;
+  max-width: 800px;
+  margin: 50px auto;
+  padding: 30px;
+  background-color: #f5f1e7; /* beige suave */
+  border-radius: 12px;
+  box-shadow: 0 6px 18px rgba(0,0,0,0.2);
+  font-family: Arial, sans-serif;
+  color: #2c3e50; /* verde oscuro */
+}
+
+.riego-container h2 {
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+.riego-container button {
+  padding: 10px 20px;
+  margin-bottom: 20px;
+  background-color: #27ae60; /* verde */
+  color: white;
+  border: none;
+  border-radius: 8px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: background-color 0.3s;
+}
+
+.riego-container button:hover {
+  background-color: #219150; /* verde más oscuro al pasar */
+}
+
+.riego-container table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-bottom: 20px;
+}
+
+.riego-container th,
+.riego-container td {
+  border: 1px solid #ccc;
+  padding: 10px;
+  text-align: left;
+}
+
+.riego-container th {
+  background-color: #27ae60; /* verde */
+  color: white;
+}
+
+.riego-container tr:nth-child(even) {
+  background-color: #f0f0f0; /* gris suave para alternar filas */
+}
+
+.riego-container td button {
+  padding: 6px 12px;
+  background-color: #e74c3c; /* rojo para eliminar */
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 14px;
+}
+
+.riego-container td button:hover {
+  background-color: #c0392b; /* rojo más oscuro al pasar */
+}
+
+.riego-container p {
+  text-align: center;
+  font-style: italic;
+  color: #7f8c8d;
+}

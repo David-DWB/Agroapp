@@ -1,0 +1,15 @@
+<div class="contacto-container">
+  <h2>Contacto</h2>
+  <form (ngSubmit)="enviar($event)">
+    <label>Nombre
+      <input name="nombre" required />
+    </label>
+    <label>Email
+      <input type="email" name="email" required />
+    </label>
+    <label>Mensaje
+      <textarea name="mensaje" required></textarea>
+    </label>
+    <button type="submit">Enviar</button>
+  </form>
+</div>
